@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+
+# large or generated
+*.mov
+*.mp4
+*.wav
+film/work/
+film/shots/
+film/stills/
+research/osm.json
+
+# photographs stay at their source
+research/img/
+research/sheets/
+research/compare/
+research/evidence/
