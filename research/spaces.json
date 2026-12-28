@@ -1,0 +1,957 @@
+{
+ "_about": "Spaces checked by eye on gallery previews. ids are ranges or lists. 'links' are connections; status confirmed = doorway or shared feature seen from both sides or in one frame, probable = one view plus context, uncertain = context only.",
+ "spaces": {
+  "courtyard_pool": {
+   "building": "main_compound",
+   "ids": [
+    "1501-1518",
+    "1606-1608",
+    "1630",
+    "1644",
+    "1645",
+    "1663",
+    "1871"
+   ],
+   "why": "stone pavilions, braced palms, pool in frame"
+  },
+  "arcade": {
+   "building": "main_compound",
+   "ids": [
+    "1519",
+    "1520",
+    "1540",
+    "1541",
+    "1563",
+    "1564",
+    "1585-1588",
+    "1733-1739"
+   ],
+   "why": "white arches, stone wall, stone-legged table"
+  },
+  "white_vault_kitchen": {
+   "building": "main_compound",
+   "ids": [
+    "1521-1539",
+    "2062-2065"
+   ],
+   "why": "white trusses, dome pendants, granite island"
+  },
+  "beamed_living_room": {
+   "building": "main_compound",
+   "ids": [
+    "1542-1562",
+    "2054-2058"
+   ],
+   "why": "dark open beams, pale block walls, fireplace, dark shelving"
+  },
+  "tropical_lounge": {
+   "building": "main_compound",
+   "ids": [
+    "1565-1583",
+    "2049-2053",
+    "1879-1882"
+   ],
+   "why": "leaf-pattern rug, white sectional, white vault"
+  },
+  "lounge_hall_bath": {
+   "building": "main_compound",
+   "ids": [
+    "1589-1605",
+    "2046-2048"
+   ],
+   "why": "orange bench, white armchair, bathroom door notice"
+  },
+  "pavilion_bedroom_1": {
+   "building": "main_compound",
+   "ids": [
+    "1609-1629"
+   ],
+   "why": "entered after exterior 1607-1608 (GPS)"
+  },
+  "pavilion_bedroom_2": {
+   "building": "main_compound",
+   "ids": [
+    "1631-1643"
+   ],
+   "why": "under renovation, blue tarpaulin; after exterior 1630 (GPS)"
+  },
+  "pavilion_bedroom_3": {
+   "building": "main_compound",
+   "ids": [
+    "1646-1662"
+   ],
+   "why": "after exteriors 1644-1645 (GPS)"
+  },
+  "pavilion_bedroom_4": {
+   "building": "main_compound",
+   "ids": [
+    "1665-1683"
+   ],
+   "why": "after exterior 1663 (GPS)"
+  },
+  "staff_kitchen_red_tile": {
+   "building": "main_compound",
+   "ids": [
+    "1686-1702",
+    "1707",
+    "2029-2032"
+   ],
+   "why": "red floor tile, slatted table, arched door"
+  },
+  "plant_corridor": {
+   "building": "main_compound",
+   "ids": [
+    "1703-1706",
+    "1708-1712",
+    "1991-1996"
+   ],
+   "why": "red tile continues, red lockers, pipework"
+  },
+  "laundry": {
+   "building": "main_compound",
+   "ids": [
+    "1713-1727",
+    "2026-2028"
+   ],
+   "why": "pale tile, washers, yellow-lid bins"
+  },
+  "master_bedroom": {
+   "building": "main_compound",
+   "ids": [
+    "1747-1767",
+    "2016-2018"
+   ],
+   "why": "blue vault, white bed, desk"
+  },
+  "wardrobe_hall": {
+   "building": "main_compound",
+   "ids": [
+    "1768-1782",
+    "2019-2021"
+   ],
+   "why": "pale block walls, arch, carved wardrobes"
+  },
+  "treatment_room": {
+   "building": "main_compound",
+   "ids": [
+    "1783-1790",
+    "1949-1952"
+   ],
+   "why": "blue table, medical equipment, louvred doors"
+  },
+  "blue_powder_room": {
+   "building": "main_compound",
+   "ids": [
+    "1791-1793"
+   ],
+   "why": "blue walls, marble vanity"
+  },
+  "master_bathroom": {
+   "building": "main_compound",
+   "ids": [
+    "1794-1812",
+    "2023-2025"
+   ],
+   "why": "blue ceiling, woven chairs, oval bath, glazed steam room"
+  },
+  "west_breezeway": {
+   "building": "west_building",
+   "ids": [
+    "1819-1824",
+    "1849",
+    "1850",
+    "1869",
+    "1870"
+   ],
+   "why": "stone passage, animal mosaic, shell mirror"
+  },
+  "library": {
+   "building": "west_building",
+   "ids": [
+    "1825-1848",
+    "2008-2011",
+    "1977",
+    "1982-1987"
+   ],
+   "why": "painted cloud ceiling, carved bookcases"
+  },
+  "dental_room": {
+   "building": "west_building",
+   "ids": [
+    "1853-1868",
+    "2006",
+    "2013-2015"
+   ],
+   "why": "yellow chair, masks, dark boards"
+  },
+  "upper_residence_living": {
+   "building": "second_residence",
+   "ids": [
+    "2078-2093",
+    "2168-2170",
+    "2197-2199"
+   ],
+   "why": "grey plank floor, white truss vault, wicker seating, white bar stools at granite island"
+  },
+  "upper_residence_entry_laundry": {
+   "building": "second_residence",
+   "ids": [
+    "2068-2077",
+    "2200-2203"
+   ],
+   "why": "glazed entry door, filing cabinet, black washers"
+  },
+  "upper_residence_bedroom": {
+   "building": "second_residence",
+   "ids": [
+    "2095-2105",
+    "2190-2195"
+   ],
+   "why": "grey plank floor, wood bed, round wall ornament, busts"
+  },
+  "upper_residence_bath_closet": {
+   "building": "second_residence",
+   "ids": [
+    "2106"
+   ],
+   "why": "dark slate tile, porthole mirrors"
+  },
+  "upper_residence_porch": {
+   "building": "second_residence",
+   "ids": [
+    "2107-2117"
+   ],
+   "why": "slate-tiled porch, white rail, surfboards, wicker"
+  },
+  "lower_flat_kitchen": {
+   "building": "second_residence",
+   "ids": [
+    "2119-2131",
+    "2185-2189"
+   ],
+   "why": "pale tile, white table, black chairs, steel fridge, louvred laundry doors"
+  },
+  "lower_flat_living": {
+   "building": "second_residence",
+   "ids": [
+    "2132-2144",
+    "2182-2184"
+   ],
+   "why": "pale tile, square column, wicker, orange rug"
+  },
+  "lower_flat_bedroom": {
+   "building": "second_residence",
+   "ids": [
+    "2145-2155",
+    "2179-2181"
+   ],
+   "why": "unmade white bed, pedestal fan, closet and glass shower"
+  },
+  "tree_terrace": {
+   "building": "second_residence",
+   "ids": [
+    "2118",
+    "2156-2162"
+   ],
+   "why": "gnarled tree through paved terrace, white furniture, building face in 2162"
+  },
+  "arcade_garage_exterior": {
+   "building": "garage_gym_block",
+   "ids": [
+    "2206-2214",
+    "2797-2798"
+   ],
+   "why": "long white block, arched bays, blue roof edge, GPS"
+  },
+  "vehicle_bays": {
+   "building": "garage_gym_block",
+   "ids": [
+    "2215-2235",
+    "2787"
+   ],
+   "why": "grey floor, white block walls, ducts, parked vehicles"
+  },
+  "gym_store": {
+   "building": "garage_gym_block",
+   "ids": [
+    "2236-2247"
+   ],
+   "why": "same ducts and floor, weight machines, tall white tank"
+  },
+  "box_store": {
+   "building": "garage_gym_block",
+   "ids": [
+    "2248-2262"
+   ],
+   "why": "boxed goods, double doors, orange tool chest"
+  },
+  "shelved_store": {
+   "building": "garage_gym_block",
+   "ids": [
+    "2263-2283",
+    "2770-2771"
+   ],
+   "why": "orange racking, stacked wicker chairs"
+  },
+  "block_workshop": {
+   "building": "garage_gym_block",
+   "ids": [
+    "2284-2304"
+   ],
+   "why": "grey cabinet, orange ladder, long bench, dark door"
+  },
+  "water_plant": {
+   "building": "garage_gym_block",
+   "ids": [
+    "2305-2323",
+    "2794-2795",
+    "2322-2323",
+    "2796"
+   ],
+   "why": "blue filter racks, white membranes, floor hatch, green mat"
+  },
+  "block_office": {
+   "building": "garage_gym_block",
+   "ids": [
+    "2324-2343",
+    "2791-2792"
+   ],
+   "why": "white block walls, metal shelving, desk, wall calendar"
+  },
+  "power_building_exterior": {
+   "building": "power_building",
+   "ids": [
+    "2344-2351",
+    "2396",
+    "2740"
+   ],
+   "why": "dark green block building, white louvred openings, roof exhausts, white double doors"
+  },
+  "fuel_tank_rooms": {
+   "building": "power_building",
+   "ids": [
+    "2371-2387",
+    "2734-2739"
+   ],
+   "why": "long white horizontal tanks, narrow grey-floored rooms"
+  },
+  "yard_container": {
+   "building": "power_building",
+   "ids": [
+    "2388-2395",
+    "2453-2456"
+   ],
+   "why": "green container, wrapped crates on gravel beside green wall"
+  },
+  "power_building_store": {
+   "building": "power_building",
+   "ids": [
+    "2397-2412",
+    "2506-2507",
+    "2730-2733"
+   ],
+   "why": "brown louvres from inside, red and yellow drums, black cabinets"
+  },
+  "power_building_comms": {
+   "building": "power_building",
+   "ids": [
+    "2413-2421",
+    "2517-2528",
+    "2627-2629",
+    "2633-2638",
+    "2721"
+   ],
+   "why": "cable racks, pinboard, tool chest"
+  },
+  "generator_hall": {
+   "building": "power_building",
+   "ids": [
+    "2422-2432",
+    "2727-2729"
+   ],
+   "why": "yellow generator sets, large ducts, grey tanks"
+  },
+  "switchgear_hall": {
+   "building": "power_building",
+   "ids": [
+    "2433-2452",
+    "2725-2726"
+   ],
+   "why": "tall grey switchgear, small desk"
+  },
+  "sprinkler_room": {
+   "building": "power_building",
+   "ids": [
+    "2468-2474",
+    "2722"
+   ],
+   "why": "red valves and vessel, white pipework"
+  },
+  "green_washroom_hut": {
+   "building": "green_washroom_hut",
+   "ids": [
+    "2551-2567",
+    "2568-2570",
+    "2755-2764"
+   ],
+   "why": "green boarded hut on deck, white tile with blue band; location not yet fixed; 2556 checked: same dark green ribbed wall, white corner trim and white door, against a stone wall"
+  },
+  "roller_shed": {
+   "building": "green_sheds",
+   "ids": [
+    "2571-2573",
+    "2577-2588",
+    "2744-2747",
+    "2753"
+   ],
+   "why": "timber-beamed shed, yellow road roller, covered watercraft, orange lift outside (GPS 2571, 2577)"
+  },
+  "oil_store": {
+   "building": "green_sheds",
+   "ids": [
+    "2589-2599",
+    "2742"
+   ],
+   "why": "white barn door, blue drums, broken opening to bare concrete room"
+  },
+  "red_shelf_store": {
+   "building": "green_sheds",
+   "ids": [
+    "2600-2608",
+    "2743"
+   ],
+   "why": "dark red timber shelving along one wall"
+  },
+  "blue_tool_room": {
+   "building": "green_sheds",
+   "ids": [
+    "2575",
+    "2576",
+    "2609-2621",
+    "2748-2750",
+    "2752"
+   ],
+   "why": "blue walls hung with tools, vine-covered green door"
+  },
+  "yellow_shelf_room": {
+   "building": "green_sheds",
+   "ids": [
+    "2622-2626",
+    "2751"
+   ],
+   "why": "yellow shelf edges and bench, green door"
+  },
+  "excavator_shed": {
+   "building": "green_sheds",
+   "ids": [
+    "2703-2720",
+    "2766-2768"
+   ],
+   "why": "tall green metal shed, white steel frame, excavators (GPS 2703-2705)"
+  },
+  "proposal_drawings": {
+   "building": "documents",
+   "ids": [
+    "2643-2702"
+   ],
+   "why": "paper drawings and maps; proposals, not proof of what was built"
+  },
+  "beach_kitchen": {
+   "building": "beach_deck",
+   "ids": [
+    "2799-2800",
+    "2804-2814",
+    "2830-2831"
+   ],
+   "why": "lattice screens, grey board wall, warm timber counters, white cabinets"
+  },
+  "beach_tree_pavilion": {
+   "building": "beach_deck",
+   "ids": [
+    "2801-2803",
+    "2815-2829"
+   ],
+   "why": "thatched roof on posts, living tree through black deck, ring chandelier, patterned loungers (GPS)"
+  },
+  "ivy_cottage_exterior": {
+   "building": "stone_cottage",
+   "ids": [
+    "2832-2837",
+    "2853-2854"
+   ],
+   "why": "ivy-covered stone, pale blue frame and pergola, dark timber door (GPS)"
+  },
+  "ivy_cottage_room": {
+   "building": "stone_cottage",
+   "ids": [
+    "2838-2852"
+   ],
+   "why": "blue exposed beams, high strip windows, wicker seats, red-brown tile"
+  },
+  "pool_house_exterior": {
+   "building": "pool_house",
+   "ids": [
+    "2857-2866"
+   ],
+   "why": "white walls, low hip roof, stone retaining wall, long pool (tag, GPS)"
+  },
+  "pool_house_utility": {
+   "building": "pool_house",
+   "ids": [
+    "2867-2870",
+    "2917-2919"
+   ],
+   "why": "extinguisher, equipment rack, blue filters"
+  },
+  "pool_house_kitchen": {
+   "building": "pool_house",
+   "ids": [
+    "2871-2875",
+    "2916"
+   ],
+   "why": "white cabinets, pale stone floor"
+  },
+  "pool_house_main_room": {
+   "building": "pool_house",
+   "ids": [
+    "2876-2888",
+    "2895-2905",
+    "2912-2915"
+   ],
+   "why": "black curved desk, stacked cushions, round wall pieces, dark glazed doors"
+  },
+  "pool_house_bathroom": {
+   "building": "pool_house",
+   "ids": [
+    "2889-2891",
+    "2906-2911"
+   ],
+   "why": "grey marble, walk-in shower, white vanity"
+  },
+  "gazebo_room": {
+   "building": "gazebo",
+   "ids": [
+    "2921-2927"
+   ],
+   "why": "faceted stone room, white boarded roof, pale timber table, small square windows (tag, GPS)"
+  },
+  "gazebo_grounds": {
+   "building": "gazebo",
+   "ids": [
+    "2928-2933"
+   ],
+   "why": "white shed, stone shower, brick-red steps to sea, small thatched shelter"
+  },
+  "coastal_path_store": {
+   "building": "temple",
+   "ids": [
+    "2934-2938"
+   ],
+   "why": "cliff path to small dark door, bare white room (GPS)"
+  },
+  "temple_exterior": {
+   "building": "temple",
+   "ids": [
+    "2940-2944"
+   ],
+   "why": "striped cube, arched timber door, corner posts, maze terrace, palms (tag, GPS)"
+  },
+  "temple_interior": {
+   "building": "temple",
+   "ids": [
+    "2945-2962"
+   ],
+   "why": "dark boards, dark painted ceiling, carved bookcase wall with twisted columns, stripped wall panels"
+  },
+  "construction_yard": {
+   "building": "construction_yard",
+   "ids": [
+    "2965-2972"
+   ],
+   "why": "stone-edged track, parked lorries on grass (tag, GPS)"
+  },
+  "gym_exterior": {
+   "building": "gym_building",
+   "ids": [
+    "2974-2981"
+   ],
+   "why": "stone building, pale blue roof edge, open stone carport (tag, GPS)"
+  },
+  "gym_interior": {
+   "building": "gym_building",
+   "ids": [
+    "2982-2999"
+   ],
+   "why": "lilac-blue walls, exposed joists, run of dark-framed windows, white closets"
+  },
+  "gym_service": {
+   "building": "gym_building",
+   "ids": [
+    "3000-3006"
+   ],
+   "why": "open ceiling services, equipment rack, fenced air units"
+  },
+  "beach_house_exterior": {
+   "building": "beach_house",
+   "ids": [
+    "3008-3014"
+   ],
+   "why": "white boarded house on turquoise stilts, lattice base, deck and stair (tag, GPS)"
+  },
+  "beach_house_office": {
+   "building": "beach_house",
+   "ids": [
+    "3015-3029",
+    "3071-3073",
+    "3031"
+   ],
+   "why": "turquoise ceiling boards, white walls, desks, sofa, dark floor; 3031 checked: underside of a black computer with maker label, on yellow patterned cloth beside a cable (file tag Beach-House)"
+  },
+  "utility_bunker": {
+   "building": "utility_bunker",
+   "ids": [
+    "3075-3079"
+   ],
+   "why": "dark green front set into slope, louvred door, bare block room (tag)"
+  },
+  "generator_shelter_area": {
+   "building": "utility_bunker",
+   "ids": [
+    "3081-3084"
+   ],
+   "why": "open white frame by cliff, green louvred doors into slope; own placard 3080 (GPS 3081)"
+  },
+  "grotto": {
+   "building": "grotto",
+   "ids": [
+    "3086-3091"
+   ],
+   "why": "roofless stone rooms, steps, covered stone dining recess (tag, GPS)"
+  },
+  "sundial": {
+   "building": "sundial",
+   "ids": [
+    "3093-3094"
+   ],
+   "why": "long dark gnomon over pale painted plaza, coloured seats (tag, GPS)"
+  },
+  "maintenance_yard": {
+   "building": "maintenance_office",
+   "ids": [
+    "3099-3100",
+    "3120",
+    "3123-3138"
+   ],
+   "why": "stone lane, timber gate, green covered sheds, blue-walled store (tag, GPS)"
+  },
+  "maintenance_office_room": {
+   "building": "maintenance_office",
+   "ids": [
+    "3101-3113",
+    "3118-3119",
+    "3121-3122",
+    "3139",
+    "3141",
+    "3143-3145",
+    "3151-3157"
+   ],
+   "why": "grey floor, slatted white desks, blue lockers, red parts bins"
+  }
+ },
+ "links": [
+  [
+   "arcade",
+   "white_vault_kitchen",
+   "door",
+   "confirmed",
+   "1520 sees kitchen; 1525 sees arcade"
+  ],
+  [
+   "arcade",
+   "beamed_living_room",
+   "door",
+   "confirmed",
+   "1541 and 1542 look in from arcade"
+  ],
+  [
+   "arcade",
+   "tropical_lounge",
+   "door",
+   "confirmed",
+   "1564-1565 look in; 1569 looks back to arcade"
+  ],
+  [
+   "tropical_lounge",
+   "lounge_hall_bath",
+   "door",
+   "probable",
+   "1589 context"
+  ],
+  [
+   "staff_kitchen_red_tile",
+   "plant_corridor",
+   "door",
+   "confirmed",
+   "1690, 1702, 1707 show both"
+  ],
+  [
+   "plant_corridor",
+   "laundry",
+   "door",
+   "confirmed",
+   "1711-1712 see laundry"
+  ],
+  [
+   "master_bedroom",
+   "wardrobe_hall",
+   "arch",
+   "confirmed",
+   "1763, 1767, 1772"
+  ],
+  [
+   "wardrobe_hall",
+   "treatment_room",
+   "door",
+   "probable",
+   "1782-1783"
+  ],
+  [
+   "treatment_room",
+   "master_bathroom",
+   "louvred doors",
+   "probable",
+   "1794"
+  ],
+  [
+   "west_breezeway",
+   "library",
+   "door",
+   "confirmed",
+   "1823-1825"
+  ],
+  [
+   "west_breezeway",
+   "dental_room",
+   "door",
+   "probable",
+   "1849-1853"
+  ],
+  [
+   "arcade",
+   "master_bedroom",
+   "door",
+   "uncertain",
+   "1746-1747 context; own exterior 1743-1746"
+  ],
+  [
+   "upper_residence_entry_laundry",
+   "upper_residence_living",
+   "door",
+   "confirmed",
+   "2072, 2076 see kitchen"
+  ],
+  [
+   "upper_residence_living",
+   "upper_residence_porch",
+   "glazed door",
+   "probable",
+   "2088, 2107"
+  ],
+  [
+   "upper_residence_bedroom",
+   "upper_residence_bath_closet",
+   "door",
+   "confirmed",
+   "2102-2106"
+  ],
+  [
+   "lower_flat_kitchen",
+   "lower_flat_living",
+   "opening",
+   "confirmed",
+   "2132, 2136, 2184-2185"
+  ],
+  [
+   "lower_flat_living",
+   "lower_flat_bedroom",
+   "door",
+   "confirmed",
+   "2148, 2179"
+  ],
+  [
+   "lower_flat_living",
+   "tree_terrace",
+   "door",
+   "confirmed",
+   "2136, 2156-2157"
+  ],
+  [
+   "upper_residence_porch",
+   "tree_terrace",
+   "stair or walk",
+   "uncertain",
+   "2117, 2158, 2162"
+  ],
+  [
+   "vehicle_bays",
+   "gym_store",
+   "open plan",
+   "confirmed",
+   "2226, 2236, 2242"
+  ],
+  [
+   "gym_store",
+   "box_store",
+   "door",
+   "probable",
+   "2247-2249"
+  ],
+  [
+   "box_store",
+   "shelved_store",
+   "door",
+   "confirmed",
+   "2257, 2263"
+  ],
+  [
+   "shelved_store",
+   "block_workshop",
+   "door",
+   "confirmed",
+   "2284"
+  ],
+  [
+   "block_workshop",
+   "water_plant",
+   "door",
+   "probable",
+   "2304-2305"
+  ],
+  [
+   "water_plant",
+   "block_office",
+   "door",
+   "probable",
+   "2324-2325"
+  ],
+  [
+   "power_building_exterior",
+   "power_building_store",
+   "double door",
+   "confirmed",
+   "2396-2397, 2399"
+  ],
+  [
+   "power_building_store",
+   "power_building_comms",
+   "door",
+   "confirmed",
+   "2413, 2418"
+  ],
+  [
+   "power_building_store",
+   "generator_hall",
+   "door",
+   "probable",
+   "2422-2425"
+  ],
+  [
+   "generator_hall",
+   "switchgear_hall",
+   "double door",
+   "probable",
+   "2433-2436"
+  ],
+  [
+   "power_building_exterior",
+   "fuel_tank_rooms",
+   "door",
+   "probable",
+   "2351, 2375"
+  ],
+  [
+   "roller_shed",
+   "oil_store",
+   "barn door",
+   "confirmed",
+   "2589, 2600"
+  ],
+  [
+   "oil_store",
+   "red_shelf_store",
+   "door",
+   "confirmed",
+   "2595, 2606"
+  ],
+  [
+   "blue_tool_room",
+   "yellow_shelf_room",
+   "adjacent doors",
+   "probable",
+   "2575-2576, 2752"
+  ],
+  [
+   "beach_kitchen",
+   "beach_tree_pavilion",
+   "open deck",
+   "confirmed",
+   "2807, 2815, 2821"
+  ],
+  [
+   "ivy_cottage_exterior",
+   "ivy_cottage_room",
+   "door",
+   "confirmed",
+   "2837, 2853"
+  ],
+  [
+   "pool_house_main_room",
+   "pool_house_kitchen",
+   "door",
+   "probable",
+   "2886, 2872"
+  ],
+  [
+   "pool_house_main_room",
+   "pool_house_bathroom",
+   "door",
+   "probable",
+   "2886, 2889"
+  ],
+  [
+   "temple_exterior",
+   "temple_interior",
+   "arched door",
+   "probable",
+   "2943, 2955"
+  ],
+  [
+   "gym_exterior",
+   "gym_interior",
+   "door",
+   "probable",
+   "2981-2982"
+  ],
+  [
+   "gym_interior",
+   "gym_service",
+   "door",
+   "probable",
+   "2999-3000"
+  ],
+  [
+   "beach_house_exterior",
+   "beach_house_office",
+   "glazed door",
+   "confirmed",
+   "3015, 3018"
+  ],
+  [
+   "maintenance_yard",
+   "maintenance_office_room",
+   "door",
+   "confirmed",
+   "3107"
+  ]
+ ]
+}
