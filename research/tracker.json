@@ -1,0 +1,1032 @@
+[
+ {
+  "id": "R1",
+  "name": "Main compound",
+  "buildings": [
+   {
+    "id": "B01",
+    "name": "Arcade, kitchen and lounges",
+    "exterior": {
+     "id": "B01-X",
+     "name": "Exterior",
+     "state": "Inspected",
+     "problems": "None seen in the views checked",
+     "done": "New shadows, wall weathering at the base, planting, grass, sky and colour",
+     "remaining": "close check from several angles, object by object",
+     "cost_ms": 32.8,
+     "evidence": "evidence/outside-1.jpg, picture 1",
+     "tests": "Reachable, safe arrival; doors open and pass"
+    },
+    "rooms": [
+     {
+      "id": "B01-1",
+      "name": "Living room",
+      "state": "Inspected",
+      "problems": "None seen in the views checked",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "close check from several angles, object by object",
+      "cost_ms": 24.8,
+      "evidence": "evidence/rooms-1.jpg, picture 1",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     },
+     {
+      "id": "B01-2",
+      "name": "Kitchen",
+      "state": "Inspected",
+      "problems": "None seen in the views checked",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "close check from several angles, object by object",
+      "cost_ms": 24.0,
+      "evidence": "evidence/rooms-1.jpg, picture 2",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     },
+     {
+      "id": "B01-3",
+      "name": "Leaf-rug lounge",
+      "state": "Inspected",
+      "problems": "None seen in the views checked",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "close check from several angles, object by object",
+      "cost_ms": 27.8,
+      "evidence": "evidence/rooms-1.jpg, picture 3",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     }
+    ]
+   },
+   {
+    "id": "B02",
+    "name": "Garden bedroom",
+    "exterior": {
+     "id": "B02-X",
+     "name": "Exterior",
+     "state": "Inspected",
+     "problems": "None seen in the views checked",
+     "done": "New shadows, wall weathering at the base, planting, grass, sky and colour",
+     "remaining": "close check from several angles, object by object",
+     "cost_ms": 35.4,
+     "evidence": "evidence/outside-1.jpg, picture 2",
+     "tests": "Reachable, safe arrival; doors open and pass"
+    },
+    "rooms": [
+     {
+      "id": "B02-1",
+      "name": "Bedroom",
+      "state": "Needs refinement",
+      "problems": "White walls are very plain",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "Fix the problem listed; close check from several angles, object by object",
+      "cost_ms": 22.1,
+      "evidence": "evidence/rooms-1.jpg, picture 4",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     }
+    ]
+   },
+   {
+    "id": "B03",
+    "name": "Bedroom under repair",
+    "exterior": {
+     "id": "B03-X",
+     "name": "Exterior",
+     "state": "Inspected",
+     "problems": "None seen in the views checked",
+     "done": "New shadows, wall weathering at the base, planting, grass, sky and colour",
+     "remaining": "close check from several angles, object by object",
+     "cost_ms": 37.7,
+     "evidence": "evidence/outside-1.jpg, picture 3",
+     "tests": "Reachable, safe arrival; doors open and pass"
+    },
+    "rooms": [
+     {
+      "id": "B03-1",
+      "name": "Bedroom",
+      "state": "Needs refinement",
+      "problems": "Large blank wall in the arrival view",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "Fix the problem listed; close check from several angles, object by object",
+      "cost_ms": 24.4,
+      "evidence": "evidence/rooms-1.jpg, picture 5",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     }
+    ]
+   },
+   {
+    "id": "B04",
+    "name": "Poolside bedroom",
+    "exterior": {
+     "id": "B04-X",
+     "name": "Exterior",
+     "state": "Needs refinement",
+     "problems": "Pool umbrella covers part of the arrival view",
+     "done": "New shadows, wall weathering at the base, planting, grass, sky and colour",
+     "remaining": "Fix the problem listed; close check from several angles, object by object",
+     "cost_ms": 40.3,
+     "evidence": "evidence/outside-1.jpg, picture 4",
+     "tests": "Reachable, safe arrival; doors open and pass"
+    },
+    "rooms": [
+     {
+      "id": "B04-1",
+      "name": "Bedroom",
+      "state": "Inspected",
+      "problems": "None seen in the views checked",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "close check from several angles, object by object",
+      "cost_ms": 21.6,
+      "evidence": "evidence/rooms-1.jpg, picture 6",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     }
+    ]
+   },
+   {
+    "id": "B05",
+    "name": "West bedroom",
+    "exterior": {
+     "id": "B05-X",
+     "name": "Exterior",
+     "state": "Inspected",
+     "problems": "None seen in the views checked",
+     "done": "New shadows, wall weathering at the base, planting, grass, sky and colour",
+     "remaining": "close check from several angles, object by object",
+     "cost_ms": 30.8,
+     "evidence": "evidence/outside-1.jpg, picture 5",
+     "tests": "Reachable, safe arrival; doors open and pass"
+    },
+    "rooms": [
+     {
+      "id": "B05-1",
+      "name": "Bedroom",
+      "state": "Needs refinement",
+      "problems": "Arrival faces an empty corner; furniture is behind you",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "Fix the problem listed; close check from several angles, object by object",
+      "cost_ms": 28.1,
+      "evidence": "evidence/rooms-1.jpg, picture 7",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     }
+    ]
+   },
+   {
+    "id": "B06",
+    "name": "Master suite and library",
+    "exterior": {
+     "id": "B06-X",
+     "name": "Exterior",
+     "state": "Needs refinement",
+     "problems": "Arrival is close to the railing; far view not judged",
+     "done": "New shadows, wall weathering at the base, planting, grass, sky and colour",
+     "remaining": "Fix the problem listed; close check from several angles, object by object",
+     "cost_ms": 34.7,
+     "evidence": "evidence/outside-1.jpg, picture 6",
+     "tests": "Reachable, safe arrival; doors open and pass"
+    },
+    "rooms": [
+     {
+      "id": "B06-1",
+      "name": "Master bedroom",
+      "state": "Needs refinement",
+      "problems": "Bed is behind you on arrival",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "Fix the problem listed; close check from several angles, object by object",
+      "cost_ms": 26.2,
+      "evidence": "evidence/rooms-1.jpg, picture 8",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     },
+     {
+      "id": "B06-2",
+      "name": "Dressing hall",
+      "state": "Inspected",
+      "problems": "None seen in the views checked",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "close check from several angles, object by object",
+      "cost_ms": 26.1,
+      "evidence": "evidence/rooms-1.jpg, picture 9",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     },
+     {
+      "id": "B06-3",
+      "name": "Blue powder room",
+      "state": "Inspected",
+      "problems": "None seen in the views checked",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "close check from several angles, object by object",
+      "cost_ms": 21.2,
+      "evidence": "evidence/rooms-1.jpg, picture 10",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     },
+     {
+      "id": "B06-4",
+      "name": "Master bathroom",
+      "state": "Inspected",
+      "problems": "None seen in the views checked",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "close check from several angles, object by object",
+      "cost_ms": 26.0,
+      "evidence": "evidence/rooms-1.jpg, picture 11",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     },
+     {
+      "id": "B06-5",
+      "name": "Treatment room",
+      "state": "Inspected",
+      "problems": "None seen in the views checked",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "close check from several angles, object by object",
+      "cost_ms": 24.6,
+      "evidence": "evidence/rooms-1.jpg, picture 12",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     },
+     {
+      "id": "B06-6",
+      "name": "Library",
+      "state": "Inspected",
+      "problems": "None seen in the views checked",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "close check from several angles, object by object",
+      "cost_ms": 24.2,
+      "evidence": "evidence/rooms-2.jpg, picture 1",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     },
+     {
+      "id": "B06-7",
+      "name": "Dental room",
+      "state": "Inspected",
+      "problems": "None seen in the views checked",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "close check from several angles, object by object",
+      "cost_ms": 29.0,
+      "evidence": "evidence/rooms-2.jpg, picture 2",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     },
+     {
+      "id": "B06-8",
+      "name": "Supply room",
+      "state": "Needs refinement",
+      "problems": "Small bare room, only a door and shelving in view",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "Fix the problem listed; close check from several angles, object by object",
+      "cost_ms": 29.0,
+      "evidence": "evidence/rooms-2.jpg, picture 3",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     }
+    ]
+   },
+   {
+    "id": "B07",
+    "name": "Lower service level",
+    "exterior": {
+     "id": "B07-X",
+     "name": "Exterior",
+     "state": "Needs refinement",
+     "problems": "Low, dark undercroft; position inferred",
+     "done": "New shadows, wall weathering at the base, planting, grass, sky and colour",
+     "remaining": "Fix the problem listed; close check from several angles, object by object",
+     "cost_ms": 28.2,
+     "evidence": "evidence/outside-1.jpg, picture 7",
+     "tests": "Reachable, safe arrival; doors open and pass"
+    },
+    "rooms": [
+     {
+      "id": "B07-1",
+      "name": "Service rooms",
+      "state": "Inspected",
+      "problems": "None seen in the views checked",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "close check from several angles, object by object",
+      "cost_ms": 18.5,
+      "evidence": "evidence/rooms-2.jpg, picture 4",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     }
+    ]
+   },
+   {
+    "id": "B08",
+    "name": "Second residence",
+    "exterior": {
+     "id": "B08-X",
+     "name": "Exterior",
+     "state": "Inspected",
+     "problems": "None seen in the views checked",
+     "done": "New shadows, wall weathering at the base, planting, grass, sky and colour",
+     "remaining": "close check from several angles, object by object",
+     "cost_ms": 26.5,
+     "evidence": "evidence/outside-1.jpg, picture 8",
+     "tests": "Reachable, safe arrival; doors open and pass"
+    },
+    "rooms": [
+     {
+      "id": "B08-1",
+      "name": "Lower floor",
+      "state": "Needs refinement",
+      "problems": "Plain archway wall fills half the view",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "Fix the problem listed; close check from several angles, object by object",
+      "cost_ms": 21.0,
+      "evidence": "evidence/rooms-2.jpg, picture 5",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     },
+     {
+      "id": "B08-2",
+      "name": "Upper floor",
+      "state": "Inspected",
+      "problems": "None seen in the views checked",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "close check from several angles, object by object",
+      "cost_ms": 29.3,
+      "evidence": "evidence/rooms-2.jpg, picture 6",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     }
+    ]
+   },
+   {
+    "id": "B09",
+    "name": "North residence",
+    "exterior": {
+     "id": "B09-X",
+     "name": "Exterior",
+     "state": "Inspected",
+     "problems": "None seen in the views checked",
+     "done": "New shadows, wall weathering at the base, planting, grass, sky and colour",
+     "remaining": "close check from several angles, object by object",
+     "cost_ms": 16.2,
+     "evidence": "evidence/outside-1.jpg, picture 9",
+     "tests": "Reachable, safe arrival; doors open and pass"
+    },
+    "rooms": []
+   }
+  ],
+  "stops": [
+   {
+    "id": "P01",
+    "name": "Courtyard and pool",
+    "state": "Inspected",
+    "problems": "None seen in the views checked",
+    "done": "New sea, sky, terrain, grass and planting",
+    "remaining": "close check from several angles, object by object",
+    "cost_ms": 21.9,
+    "evidence": "evidence/stops.jpg, picture 1",
+    "tests": "Reachable, safe arrival"
+   }
+  ]
+ },
+ {
+  "id": "R2",
+  "name": "North beach and dock",
+  "buildings": [],
+  "stops": [
+   {
+    "id": "P02",
+    "name": "Dock",
+    "state": "Inspected",
+    "problems": "None seen in the views checked",
+    "done": "New sea, sky, terrain, grass and planting",
+    "remaining": "close check from several angles, object by object",
+    "cost_ms": 19.1,
+    "evidence": "evidence/stops.jpg, picture 2",
+    "tests": "Reachable, safe arrival"
+   },
+   {
+    "id": "P03",
+    "name": "North beach",
+    "state": "Inspected",
+    "problems": "None seen in the views checked",
+    "done": "New sea, sky, terrain, grass and planting",
+    "remaining": "close check from several angles, object by object",
+    "cost_ms": 18.9,
+    "evidence": "evidence/stops.jpg, picture 3",
+    "tests": "Reachable, safe arrival"
+   }
+  ]
+ },
+ {
+  "id": "R3",
+  "name": "Service area",
+  "buildings": [
+   {
+    "id": "B10",
+    "name": "Garage and stores",
+    "exterior": {
+     "id": "B10-X",
+     "name": "Exterior",
+     "state": "Inspected",
+     "problems": "None seen in the views checked",
+     "done": "New shadows, wall weathering at the base, planting, grass, sky and colour",
+     "remaining": "close check from several angles, object by object",
+     "cost_ms": 24.6,
+     "evidence": "evidence/outside-2.jpg, picture 1",
+     "tests": "Reachable, safe arrival; doors open and pass"
+    },
+    "rooms": [
+     {
+      "id": "B10-1",
+      "name": "Garage",
+      "state": "Needs refinement",
+      "problems": "Large blank block wall",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "Fix the problem listed; close check from several angles, object by object",
+      "cost_ms": 22.5,
+      "evidence": "evidence/rooms-2.jpg, picture 7",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     }
+    ]
+   },
+   {
+    "id": "B11",
+    "name": "Power building",
+    "exterior": {
+     "id": "B11-X",
+     "name": "Exterior",
+     "state": "Needs refinement",
+     "problems": "Crates beside the wall are plain white blocks; corner boards show dark ticks",
+     "done": "New shadows, wall weathering at the base, planting, grass, sky and colour",
+     "remaining": "Fix the problem listed; close check from several angles, object by object",
+     "cost_ms": 20.6,
+     "evidence": "evidence/outside-2.jpg, picture 2",
+     "tests": "Reachable, safe arrival; doors open and pass"
+    },
+    "rooms": [
+     {
+      "id": "B11-1",
+      "name": "Generator hall and stores",
+      "state": "Inspected",
+      "problems": "None seen in the views checked",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "close check from several angles, object by object",
+      "cost_ms": 19.7,
+      "evidence": "evidence/rooms-2.jpg, picture 8",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     }
+    ]
+   },
+   {
+    "id": "B12",
+    "name": "Work sheds",
+    "exterior": {
+     "id": "B12-X",
+     "name": "Exterior",
+     "state": "Inspected",
+     "problems": "None seen in the views checked",
+     "done": "New shadows, wall weathering at the base, planting, grass, sky and colour. Vehicles and roller rebuilt",
+     "remaining": "close check from several angles, object by object",
+     "cost_ms": 24.3,
+     "evidence": "evidence/outside-2.jpg, picture 3",
+     "tests": "Reachable, safe arrival; doors open and pass"
+    },
+    "rooms": [
+     {
+      "id": "B12-1",
+      "name": "Roller-door shed",
+      "state": "Inspected",
+      "problems": "None seen in the views checked",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure. Covered craft, trailers and roller rebuilt",
+      "remaining": "close check from several angles, object by object",
+      "cost_ms": 23.3,
+      "evidence": "evidence/rooms-2.jpg, picture 9",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     },
+     {
+      "id": "B12-2",
+      "name": "Tool room",
+      "state": "Needs refinement",
+      "problems": "Few tools on a large wall; vice is a plain block",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure. Hand tools rebuilt",
+      "remaining": "Fix the problem listed; close check from several angles, object by object",
+      "cost_ms": 20.7,
+      "evidence": "evidence/rooms-2.jpg, picture 10",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     }
+    ]
+   },
+   {
+    "id": "B13",
+    "name": "Machinery shed",
+    "exterior": {
+     "id": "B13-X",
+     "name": "Exterior",
+     "state": "Needs refinement",
+     "problems": "Excavator boom reaches close to the shed roof",
+     "done": "New shadows, wall weathering at the base, planting, grass, sky and colour. Excavators and cart rebuilt",
+     "remaining": "Fix the problem listed; close check from several angles, object by object",
+     "cost_ms": 25.8,
+     "evidence": "evidence/outside-2.jpg, picture 4",
+     "tests": "Reachable, safe arrival; doors open and pass"
+    },
+    "rooms": [
+     {
+      "id": "B13-1",
+      "name": "Machinery bay",
+      "state": "Inspected",
+      "problems": "None seen in the views checked",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure. Excavators and cart rebuilt",
+      "remaining": "close check from several angles, object by object",
+      "cost_ms": 18.2,
+      "evidence": "evidence/rooms-2.jpg, picture 11",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     }
+    ]
+   },
+   {
+    "id": "B14",
+    "name": "Washroom hut",
+    "exterior": {
+     "id": "B14-X",
+     "name": "Exterior",
+     "state": "Inspected",
+     "problems": "None seen in the views checked",
+     "done": "New shadows, wall weathering at the base, planting, grass, sky and colour",
+     "remaining": "close check from several angles, object by object",
+     "cost_ms": 21.3,
+     "evidence": "evidence/outside-2.jpg, picture 5",
+     "tests": "Reachable, safe arrival; doors open and pass"
+    },
+    "rooms": [
+     {
+      "id": "B14-1",
+      "name": "Washroom",
+      "state": "Inspected",
+      "problems": "None seen in the views checked",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "close check from several angles, object by object",
+      "cost_ms": 24.1,
+      "evidence": "evidence/rooms-2.jpg, picture 12",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     }
+    ]
+   },
+   {
+    "id": "B15",
+    "name": "Maintenance office",
+    "exterior": {
+     "id": "B15-X",
+     "name": "Exterior",
+     "state": "Inspected",
+     "problems": "None seen in the views checked",
+     "done": "New shadows, wall weathering at the base, planting, grass, sky and colour",
+     "remaining": "close check from several angles, object by object",
+     "cost_ms": 23.0,
+     "evidence": "evidence/outside-2.jpg, picture 6",
+     "tests": "Reachable, safe arrival; doors open and pass"
+    },
+    "rooms": [
+     {
+      "id": "B15-1",
+      "name": "Office",
+      "state": "Inspected",
+      "problems": "None seen in the views checked",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "close check from several angles, object by object",
+      "cost_ms": 24.4,
+      "evidence": "evidence/rooms-3.jpg, picture 1",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     }
+    ]
+   },
+   {
+    "id": "B16",
+    "name": "Covered stores",
+    "exterior": {
+     "id": "B16-X",
+     "name": "Exterior",
+     "state": "Needs refinement",
+     "problems": "Mostly racking; little surface wear",
+     "done": "New shadows, wall weathering at the base, planting, grass, sky and colour. Lorry rebuilt",
+     "remaining": "Fix the problem listed; close check from several angles, object by object",
+     "cost_ms": 24.5,
+     "evidence": "evidence/outside-2.jpg, picture 7",
+     "tests": "Reachable, safe arrival; doors open and pass"
+    },
+    "rooms": [
+     {
+      "id": "B16-1",
+      "name": "Closed store",
+      "state": "Inspected",
+      "problems": "None seen in the views checked",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "close check from several angles, object by object",
+      "cost_ms": 21.4,
+      "evidence": "evidence/rooms-3.jpg, picture 2",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     }
+    ]
+   }
+  ],
+  "stops": []
+ },
+ {
+  "id": "R4",
+  "name": "Cottage lawns",
+  "buildings": [
+   {
+    "id": "B17",
+    "name": "Ivy cottage",
+    "exterior": {
+     "id": "B17-X",
+     "name": "Exterior",
+     "state": "Inspected",
+     "problems": "None seen in the views checked",
+     "done": "New shadows, wall weathering at the base, planting, grass, sky and colour",
+     "remaining": "close check from several angles, object by object",
+     "cost_ms": 19.8,
+     "evidence": "evidence/outside-2.jpg, picture 8",
+     "tests": "Reachable, safe arrival; doors open and pass"
+    },
+    "rooms": [
+     {
+      "id": "B17-1",
+      "name": "Cottage room",
+      "state": "Inspected",
+      "problems": "None seen in the views checked",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "close check from several angles, object by object",
+      "cost_ms": 20.8,
+      "evidence": "evidence/rooms-3.jpg, picture 3",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     }
+    ]
+   }
+  ],
+  "stops": [
+   {
+    "id": "P04",
+    "name": "Helipad",
+    "state": "Inspected",
+    "problems": "None seen in the views checked",
+    "done": "New sea, sky, terrain, grass and planting",
+    "remaining": "close check from several angles, object by object",
+    "cost_ms": 20.9,
+    "evidence": "evidence/stops.jpg, picture 4",
+    "tests": "Reachable, safe arrival"
+   }
+  ]
+ },
+ {
+  "id": "R5",
+  "name": "East beach",
+  "buildings": [
+   {
+    "id": "B18",
+    "name": "Beach house",
+    "exterior": {
+     "id": "B18-X",
+     "name": "Exterior",
+     "state": "Inspected",
+     "problems": "None seen in the views checked",
+     "done": "New shadows, wall weathering at the base, planting, grass, sky and colour",
+     "remaining": "close check from several angles, object by object",
+     "cost_ms": 22.0,
+     "evidence": "evidence/outside-2.jpg, picture 9",
+     "tests": "Reachable, safe arrival; doors open and pass"
+    },
+    "rooms": [
+     {
+      "id": "B18-1",
+      "name": "Beach house room",
+      "state": "Inspected",
+      "problems": "None seen in the views checked",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "close check from several angles, object by object",
+      "cost_ms": 21.0,
+      "evidence": "evidence/rooms-3.jpg, picture 4",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     }
+    ]
+   }
+  ],
+  "stops": [
+   {
+    "id": "P05",
+    "name": "East beach",
+    "state": "Inspected",
+    "problems": "None seen in the views checked",
+    "done": "New sea, sky, terrain, grass and planting",
+    "remaining": "close check from several angles, object by object",
+    "cost_ms": 17.2,
+    "evidence": "evidence/stops.jpg, picture 5",
+    "tests": "Reachable, safe arrival"
+   },
+   {
+    "id": "P06",
+    "name": "Watchtower rise",
+    "state": "Inspected",
+    "problems": "None seen in the views checked",
+    "done": "New sea, sky, terrain, grass and planting",
+    "remaining": "close check from several angles, object by object",
+    "cost_ms": 22.4,
+    "evidence": "evidence/stops.jpg, picture 6",
+    "tests": "Reachable, safe arrival"
+   }
+  ]
+ },
+ {
+  "id": "R6",
+  "name": "South-east point",
+  "buildings": [
+   {
+    "id": "B19",
+    "name": "Utility bunker",
+    "exterior": {
+     "id": "B19-X",
+     "name": "Exterior",
+     "state": "Needs refinement",
+     "problems": "Bush crowds the arrival view",
+     "done": "New shadows, wall weathering at the base, planting, grass, sky and colour. Front seated in the slope, capped, creeper added",
+     "remaining": "Fix the problem listed; close check from several angles, object by object",
+     "cost_ms": 25.6,
+     "evidence": "evidence/outside-3.jpg, picture 1",
+     "tests": "Reachable, safe arrival; doors open and pass"
+    },
+    "rooms": [
+     {
+      "id": "B19-1",
+      "name": "Plant room",
+      "state": "Needs refinement",
+      "problems": "Sparse; plain",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "Fix the problem listed; close check from several angles, object by object",
+      "cost_ms": 17.5,
+      "evidence": "evidence/rooms-3.jpg, picture 5",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     }
+    ]
+   }
+  ],
+  "stops": [
+   {
+    "id": "P07",
+    "name": "South-east shore",
+    "state": "Inspected",
+    "problems": "None seen in the views checked",
+    "done": "New sea, sky, terrain, grass and planting",
+    "remaining": "close check from several angles, object by object",
+    "cost_ms": 16.8,
+    "evidence": "evidence/stops.jpg, picture 7",
+    "tests": "Reachable, safe arrival"
+   }
+  ]
+ },
+ {
+  "id": "R7",
+  "name": "Central ridge",
+  "buildings": [
+   {
+    "id": "B20",
+    "name": "Gym",
+    "exterior": {
+     "id": "B20-X",
+     "name": "Exterior",
+     "state": "Inspected",
+     "problems": "None seen in the views checked",
+     "done": "New shadows, wall weathering at the base, planting, grass, sky and colour",
+     "remaining": "close check from several angles, object by object",
+     "cost_ms": 23.9,
+     "evidence": "evidence/outside-3.jpg, picture 2",
+     "tests": "Reachable, safe arrival; doors open and pass"
+    },
+    "rooms": [
+     {
+      "id": "B20-1",
+      "name": "Gym",
+      "state": "Needs refinement",
+      "problems": "Mirror wall is plain",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "Fix the problem listed; close check from several angles, object by object",
+      "cost_ms": 22.2,
+      "evidence": "evidence/rooms-3.jpg, picture 6",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     }
+    ]
+   },
+   {
+    "id": "B21",
+    "name": "Beach pavilion",
+    "exterior": {
+     "id": "B21-X",
+     "name": "Exterior",
+     "state": "Inspected",
+     "problems": "None seen in the views checked",
+     "done": "New shadows, wall weathering at the base, planting, grass, sky and colour",
+     "remaining": "close check from several angles, object by object",
+     "cost_ms": 24.7,
+     "evidence": "evidence/outside-3.jpg, picture 3",
+     "tests": "Reachable, safe arrival; doors open and pass"
+    },
+    "rooms": []
+   }
+  ],
+  "stops": [
+   {
+    "id": "P08",
+    "name": "Sundial",
+    "state": "Inspected",
+    "problems": "None seen in the views checked",
+    "done": "New sea, sky, terrain, grass and planting. Seats, paving joints, rim and gnomon rebuilt",
+    "remaining": "close check from several angles, object by object",
+    "cost_ms": 22.0,
+    "evidence": "evidence/stops.jpg, picture 8",
+    "tests": "Reachable, safe arrival"
+   }
+  ]
+ },
+ {
+  "id": "R8",
+  "name": "South cove",
+  "buildings": [
+   {
+    "id": "B22",
+    "name": "Grotto",
+    "exterior": {
+     "id": "B22-X",
+     "name": "Exterior",
+     "state": "Inspected",
+     "problems": "None seen in the views checked",
+     "done": "New shadows, wall weathering at the base, planting, grass, sky and colour",
+     "remaining": "close check from several angles, object by object",
+     "cost_ms": 18.2,
+     "evidence": "evidence/outside-3.jpg, picture 4",
+     "tests": "Reachable, safe arrival; doors open and pass"
+    },
+    "rooms": []
+   }
+  ],
+  "stops": [
+   {
+    "id": "P09",
+    "name": "South beach",
+    "state": "Inspected",
+    "problems": "None seen in the views checked",
+    "done": "New sea, sky, terrain, grass and planting",
+    "remaining": "close check from several angles, object by object",
+    "cost_ms": 19.5,
+    "evidence": "evidence/stops.jpg, picture 9",
+    "tests": "Reachable, safe arrival"
+   }
+  ]
+ },
+ {
+  "id": "R9",
+  "name": "Old tennis court yard",
+  "buildings": [],
+  "stops": [
+   {
+    "id": "P10",
+    "name": "Construction yard",
+    "state": "Inspected",
+    "problems": "None seen in the views checked",
+    "done": "New sea, sky, terrain, grass and planting. Lorries and excavator rebuilt",
+    "remaining": "close check from several angles, object by object",
+    "cost_ms": 34.8,
+    "evidence": "evidence/stops.jpg, picture 10",
+    "tests": "Reachable, safe arrival"
+   }
+  ]
+ },
+ {
+  "id": "R10",
+  "name": "West point",
+  "buildings": [
+   {
+    "id": "B23",
+    "name": "Pool house",
+    "exterior": {
+     "id": "B23-X",
+     "name": "Exterior",
+     "state": "Inspected",
+     "problems": "None seen in the views checked",
+     "done": "New shadows, wall weathering at the base, planting, grass, sky and colour",
+     "remaining": "close check from several angles, object by object",
+     "cost_ms": 23.6,
+     "evidence": "evidence/outside-3.jpg, picture 5",
+     "tests": "Reachable, safe arrival; doors open and pass"
+    },
+    "rooms": [
+     {
+      "id": "B23-1",
+      "name": "Pool house rooms",
+      "state": "Inspected",
+      "problems": "None seen in the views checked",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "close check from several angles, object by object",
+      "cost_ms": 20.1,
+      "evidence": "evidence/rooms-3.jpg, picture 7",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     }
+    ]
+   },
+   {
+    "id": "B24",
+    "name": "Gazebo",
+    "exterior": {
+     "id": "B24-X",
+     "name": "Exterior",
+     "state": "Inspected",
+     "problems": "None seen in the views checked",
+     "done": "New shadows, wall weathering at the base, planting, grass, sky and colour",
+     "remaining": "close check from several angles, object by object",
+     "cost_ms": 20.3,
+     "evidence": "evidence/outside-3.jpg, picture 6",
+     "tests": "Reachable, safe arrival; doors open and pass"
+    },
+    "rooms": [
+     {
+      "id": "B24-1",
+      "name": "Gazebo",
+      "state": "Inspected",
+      "problems": "None seen in the views checked",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "close check from several angles, object by object",
+      "cost_ms": 18.5,
+      "evidence": "evidence/rooms-3.jpg, picture 8",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     }
+    ]
+   }
+  ],
+  "stops": [
+   {
+    "id": "P11",
+    "name": "West shore",
+    "state": "Inspected",
+    "problems": "None seen in the views checked",
+    "done": "New sea, sky, terrain, grass and planting",
+    "remaining": "close check from several angles, object by object",
+    "cost_ms": 27.9,
+    "evidence": "evidence/stops.jpg, picture 11",
+    "tests": "Reachable, safe arrival"
+   }
+  ]
+ },
+ {
+  "id": "R11",
+  "name": "South-west point",
+  "buildings": [
+   {
+    "id": "B25",
+    "name": "Temple",
+    "exterior": {
+     "id": "B25-X",
+     "name": "Exterior",
+     "state": "Inspected",
+     "problems": "None seen in the views checked",
+     "done": "New shadows, wall weathering at the base, planting, grass, sky and colour",
+     "remaining": "close check from several angles, object by object",
+     "cost_ms": 19.3,
+     "evidence": "evidence/outside-3.jpg, picture 7",
+     "tests": "Reachable, safe arrival; doors open and pass"
+    },
+    "rooms": [
+     {
+      "id": "B25-1",
+      "name": "Temple",
+      "state": "Needs refinement",
+      "problems": "Folded frame and boards are simplified",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "Fix the problem listed; close check from several angles, object by object",
+      "cost_ms": 19.2,
+      "evidence": "evidence/rooms-3.jpg, picture 9",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     }
+    ]
+   },
+   {
+    "id": "B26",
+    "name": "Cliff path store",
+    "exterior": {
+     "id": "B26-X",
+     "name": "Exterior",
+     "state": "Inspected",
+     "problems": "None seen in the views checked",
+     "done": "New shadows, wall weathering at the base, planting, grass, sky and colour",
+     "remaining": "close check from several angles, object by object",
+     "cost_ms": 26.0,
+     "evidence": "evidence/outside-3.jpg, picture 8",
+     "tests": "Reachable, safe arrival; doors open and pass"
+    },
+    "rooms": [
+     {
+      "id": "B26-1",
+      "name": "Store",
+      "state": "Needs refinement",
+      "problems": "Nearly empty; boxes are plain",
+      "done": "New wood grain, corner shading, warmer bounce light, exposure",
+      "remaining": "Fix the problem listed; close check from several angles, object by object",
+      "cost_ms": 17.3,
+      "evidence": "evidence/rooms-3.jpg, picture 10",
+      "tests": "Reachable, safe arrival; doors open and pass"
+     }
+    ]
+   }
+  ],
+  "stops": [
+   {
+    "id": "P12",
+    "name": "South-west cliffs",
+    "state": "Needs refinement",
+    "problems": "Sea seen from height is still a little flat",
+    "done": "New sea, sky, terrain, grass and planting",
+    "remaining": "Fix the problem listed; close check from several angles, object by object",
+    "cost_ms": 25.7,
+    "evidence": "evidence/stops.jpg, picture 12",
+    "tests": "Reachable, safe arrival"
+   }
+  ]
+ }
+]
